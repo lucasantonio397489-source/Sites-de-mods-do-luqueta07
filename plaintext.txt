@@ -1,0 +1,6 @@
+📁 luquetas-mods/
+├── index.html        ← Página inicial (com sua foto!)
+├── mods.html         ← Página de Mods
+├── modpacks.html     ← Página de Modpacks
+├── texturas.html     ← Página de Texturas
+└── estilo.css        ← Cores e aparência
