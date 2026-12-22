@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luquetas Mods</title>
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: linear-gradient(180deg, #2a1050 0%, #1a0a30 100%);
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  color: white;
+}
+
+.perfil-img {
+  width: 220px;
+  height: 220px;
+  border-radius: 16px;
+  border: 4px solid #a855f7;
+  box-shadow: 0 0 25px rgba(168, 85, 247, 0.5);
+  margin-bottom: 30px;
+}
+
+h1 {
+  font-size: 60px;
+  color: #d8b4fe;
+  text-align: center;
+  letter-spacing: 3px;
+  text-shadow: 0 0 15px rgba(216, 180, 254, 0.6);
+  line-height: 1.1;
+}
+
+.subtitulo {
+  font-size: 20px;
+  color: #c4b5fd;
+  margin: 15px 0 50px 0;
+  text-align: center;
+}
+
+.botoes {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  width: 100%;
+  max-width: 420px;
+}
+
+.botao {
+  background: linear-gradient(180deg, #7c3aed 0%, #5b21b6 100%);
+  border: 3px solid #a855f7;
+  border-radius: 14px;
+  padding: 22px;
+  color: white;
+  font-size: 26px;
+  font-weight: bold;
+  cursor: pointer;
+  text-align: center;
+  box-shadow: 0 0 12px rgba(168, 85, 247, 0.3);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.botao:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 20px rgba(168, 85, 247, 0.5);
+}
+
+@media(max-width: 480px) {
+  h1 { font-size: 42px; }
+  .botao { font-size: 20px; padding: 18px; }
+  .perfil-img { width: 180px; height: 180px; }
+}
+</style>
+</head>
+<body>
+
+<img src="sua-foto-perfil.png" alt="Luquetas Mods" class="perfil-img">
+
+<h1>LUQUETAS<br>MODS</h1>
+<p class="subtitulo">Os melhores para o seu Minecraft!</p>
+
+<div class="botoes">
+  <a href="mods.html" class="botao">⚙️ MODS</a>
+  <a href="modpacks.html" class="botao">📦 MODPACKS</a>
+  <a href="texturas.html" class="botao">🎨 TEXTURAS</a>
+</div>
+
+</body>
+</html>
